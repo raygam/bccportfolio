@@ -1,0 +1,90 @@
+<html>
+<head>
+<title>JavaScript -Rock, Paper, Scissor Game</title>
+</head>
+<body>
+<script>
+   var playAgain = "Y";
+   do
+     {
+
+      var rpsNum = Math.floor(Math.random()*3)+1;
+      console.log(rpsNum); // 
+      do
+        {
+         var rpsUser = parseInt(prompt("Enter your quess. 1 for Rock, 2 for Paper, 3 for Scissor."));
+         
+         if (rpsUser !== 1 && rpsUser !== 2 && rpsUser !== 3) {
+            alert("Invalid choice. Please enter 1, 2, or 3.");
+         }
+
+        } while (isNaN(rpsUser) || rpsUser < 1 || rpsUser > 3);
+
+
+        // 2026-11-23   RG
+        // I don't recall if we covered the switch statement or not. 
+        // I-have used it extensively in C# so I thought I would-
+        // use it here.
+         switch (rpsNum) {
+            case 1:
+                if (rpsUser == 1)
+                {
+                    alert("I also selected Rock - we tied !!")
+                }
+                else
+                {
+                    if(rpsUser == 2)
+                    {
+                        alert("Your Paper beat my Rock, you win !!")
+                    }
+                    else
+                    {
+                        alert("My Rock smashed your scissor, I win !!")
+                    }
+                }                
+                break;
+            case 2:          
+                if (rpsUser == 1)
+                {
+                    alert("My Paper beat your Rock, I win !!")
+                }
+                else
+                {
+                    if(rpsUser == 2)
+                    {
+                        alert("I also selected Paper, we tied !!")
+                    }
+                    else
+                    {
+                        alert("Your Scissor beat my Paper, you win !!")
+                    }
+                }                
+                break;
+            case 3:
+                if (rpsUser == 1)
+                {
+                    alert("Your Rock smashed my Scissor, you win !!")
+                }
+                else
+                { 
+                    if(rpsUser == 2)
+                    {
+                        alert("My scissor beat your paper, I win !!")
+                    }
+                    else
+                    {
+                        alert("I also selected Scissor, we tied !!")
+                    }
+                }                
+                break;
+
+            default:                      
+                alert("Invalid choice, select 1 for Rock, 2 for Paper, 3 for Scissor.")
+            }
+
+
+        playAgain = prompt("Do you want to play again, Y or N");
+       } while ((playAgain != "N")&&(playAgain != 'n'))
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hours Needed Calculator</title>
+</head>
+<body>
+  <h1>Hours Needed Calculator</h1>
+  <p id="result"></p>
+
+  <script>
+    // Prompt for pay rate and desired weekly income
+    var payPerHour = parseFloat(prompt("Enter your pay per hour:"));
+    var weeklyIncome = parseFloat(prompt("Enter your desired weekly income:"));
+
+    var output = document.getElementById("result");
+
+    // Validate input
+    if (isNaN(payPerHour) || isNaN(weeklyIncome) || payPerHour <= 0) {
+      output.textContent = "Please reload the page and enter valid positive numbers.";
+    } else {
+      // Hours needed = desired income / hourly pay
+      var hoursNeeded = weeklyIncome / payPerHour;
+
+      output.textContent = "To earn $" + weeklyIncome.toFixed(2) +
+        " per week at $" + payPerHour.toFixed(2) +
+        " per hour, you need to work " + hoursNeeded + " hours.";
+    }
+
+
+    document.write("<p>Pseudocode</p>");
+    document.write("<ol>");
+    document.write("<li>Input pay per hour</li>");
+    document.write("<li>Input desired weekly income</li>");
+    document.write("<li>Calculate hours needed</li>");
+    document.write("<li>Output hours needed</li>");
+    document.write("</ol>");
+
+
+
+  </script>
+</body>
+</html>
