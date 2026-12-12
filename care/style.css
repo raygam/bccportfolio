@@ -1,0 +1,68 @@
+  :root {
+    --navy: #14213d;
+    --red: #b3202a;
+    --gold: #e0a82e;
+    --stock: #eef1f4;
+    --ink: #1b1f27;
+    --line: #c9d0d9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Barlow", Arial, sans-serif; background: var(--stock); color: var(--ink); line-height: 1.55; }
+  h1, h2, h3 { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; line-height: 1.15; margin: 0; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header: a pennant-style banner */
+  header { background: var(--navy); color: #fff; padding: 48px 0 40px; border-bottom: 8px solid var(--red); }
+  header h1 { font-size: clamp(2.2rem, 7vw, 4rem); }
+  header p { max-width: 52ch; margin: 14px 0 0; color: #d5dbe6; font-size: 1.1rem; }
+  nav { background: var(--gold); }
+  nav a { display: inline-block; padding: 10px 16px 10px 0; color: var(--navy); font-weight: 600; text-decoration: none; }
+  nav a:hover, nav a:focus-visible { text-decoration: underline; }
+
+  section { padding: 44px 0 8px; }
+  h2 { font-size: 1.9rem; color: var(--navy); margin-bottom: 8px; }
+  .lede { max-width: 62ch; margin: 0 0 22px; }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; }
+  .card { background: #fff; border: 6px solid var(--navy); border-radius: 10px; padding: 10px; }
+  .card .photo-unused { aspect-ratio: 5 / 7; background: repeating-linear-gradient(45deg, #dfe4ea, #dfe4ea 10px, #e8ecf0 10px, #e8ecf0 20px); display: grid; place-items: center; color: #6b7684; font-size: .9rem; text-align: center; padding: 10px; }
+  .card img { width: 100%; height: auto; display: block; border-radius: 3px; }
+  .card h3 { font-size: 1.1rem; margin-top: 10px; color: var(--red); }
+  .card p { margin: 4px 0 0; font-size: .95rem; }
+
+  /* Table */
+  .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); }
+  table { border-collapse: collapse; width: 100%; min-width: 640px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  thead th { background: var(--navy); color: #fff; font-weight: 600; }
+  tbody tr:nth-child(even) { background: #f6f8fa; }
+  td.empty { text-align: center; color: #6b7684; padding: 22px; }
+  .remove { background: none; border: 1px solid var(--red); color: var(--red); border-radius: 4px; padding: 3px 10px; cursor: pointer; font: inherit; }
+  .remove:hover, .remove:focus-visible { background: var(--red); color: #fff; }
+
+  /* Form */
+  form { background: #fff; border: 1px solid var(--line); border-left: 8px solid var(--gold); padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+  label { display: grid; gap: 4px; font-weight: 600; font-size: .95rem; }
+  input, select { font: inherit; padding: 8px; border: 1px solid #98a2b0; border-radius: 4px; background: #fff; }
+  input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 1px; }
+  .full { grid-column: 1 / -1; }
+  .add { background: var(--red); color: #fff; border: 0; border-radius: 4px; padding: 12px 20px; font: inherit; font-weight: 600; cursor: pointer; justify-self: start; }
+  .add:hover { background: #8f1922; }
+  #msg { margin: 0; min-height: 1.5em; font-weight: 600; color: var(--navy); }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 0; }
+  .stats div { background: #fff; border: 1px solid var(--line); padding: 14px 16px; }
+  .stats dt { font-size: .9rem; color: #4a5565; }
+  .stats dd { margin: 2px 0 0; font-family: "Alfa Slab One", Georgia, serif; font-size: 1.6rem; color: var(--navy); }
+
+  footer { margin-top: 50px; background: var(--navy); color: #d5dbe6; padding: 24px 0; }
+  footer ul { margin: 8px 0 0; padding-left: 20px; }
+.sr{position:absolute;left:-9999px}
+
+caption { text-align: left; padding: 10px 12px; caption-side: top; font-weight: 600; }
+.links { padding-left: 20px; max-width: 70ch; }
+.links li { margin-bottom: 6px; }
+a { color: var(--red); }
+footer a { color: var(--gold); }

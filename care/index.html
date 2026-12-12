@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Cards </title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>My Cards</h1>
+    <p>I started collecting when I was maybe 7 or 8 years old. My dad would get me a pack of cards at a local drug 
+      store when he was grabbing a few things. A handful of years later, I started buying complete sets of cards. I 
+      think my first complete set was 1985 Topps set. Thats about when I also started buying individual cards. 
+      This page is only part of my inventory, and you can add new cards to it below. (For these purposes, nothing 
+      is saved to a database)</p>
+  </div>
+</header>
+
+<nav aria-label="Page sections">
+  <div class="wrap">
+    <a href="#highlights">Highlights</a>
+    <a href="#inventory">Inventory</a>
+    <a href="#add">Add a card</a>
+    <a href="#stats">Stats</a>
+    <a href="#wishlist">Wish list</a>
+    <a href="#learn">Learn more</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="highlights">
+    <h2>Highlights</h2>
+    <p class="lede">Some of my favorites.</p>
+    <div class="cards">
+      <article class="card">
+        <img src="clemente-73.png" alt="Placeholder for my Roberto Clemente 1973 Topps card">
+        <h3>Roberto Clemente</h3>
+        <p>1973 Topps #50. This was one of the first cards I purchased individually.</p>
+      </article>
+      <article class="card">
+        <img src="henderson-80.png" alt="Placeholder for my Rickey Henderson 1980 Topps card">
+        <h3>Rickey Henderson</h3>
+        <p>1980 Topps #482. He was one of my favorite players when I started collecting. Possibly my most valuable card.</p>
+      </article>
+      <article class="card">
+        <img src="winfield-76.png" alt="Placeholder for my Dave Winfield 1976 SP card">
+        <h3>Dave Winfield</h3>
+        <p>1976 SP #160. Oldest card of his that I have. Collected his cards after he started playing for the Yankees.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="inventory">
+    <h2>Inventory</h2>
+    <p class="lede">Part of my collection.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Baseball cards I own</caption>
+        <thead>
+          <tr>
+            <th scope="col">Player</th>
+            <th scope="col">Team</th>
+            <th scope="col">Year</th>
+            <th scope="col">Set</th>
+            <th scope="col">Card #</th>
+            <th scope="col">Condition</th>
+            <th scope="col"><span class="sr">Remove</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="add">
+    <h2>Add a card</h2>
+    <p class="lede">Add a new card to the collection.</p>
+    <form id="card-form">
+      <label>Player
+        <input name="player" required placeholder="e.g. Nolan Ryan">
+      </label>
+      <label>Team
+        <input name="team" required placeholder="e.g. Texas Rangers">
+      </label>
+      <label>Year
+        <input name="year" type="number" min="1860" max="2100" required placeholder="e.g. 1991">
+      </label>
+      <label>Set
+        <input name="set" required placeholder="e.g. Topps">
+      </label>
+      <label>Card #
+        <input name="number" required placeholder="e.g. 750">
+      </label>
+      <label>Condition
+        <select name="condition">
+          <option>Mint</option>
+          <option>Near Mint</option>
+          <option selected>Excellent</option>
+          <option>Good</option>
+          <option>Fair</option>
+          <option>Poor</option>
+        </select>
+      </label>
+      <button class="add full" type="submit">Add to collection</button>
+      <p id="msg" class="full" role="status"></p>
+    </form>
+  </section>
+
+  <section id="stats">
+    <h2>Collection stats</h2>
+    <dl class="stats">
+      <div><dt>Total cards</dt><dd id="s-total">0</dd></div>
+      <div><dt>Oldest card</dt><dd id="s-oldest">n/a</dd></div>
+      <div><dt>Most collected team</dt><dd id="s-team">n/a</dd></div>
+    </dl>
+  </section>
+
+  <section id="wishlist">
+    <h2>Wish list</h2>
+    <p class="lede">Cards I’m still hunting for:</p>
+    <ul>
+      <li>1970 Thurman Munson</li>
+      <li>1983 Don Mattingly</li>
+    </ul>
+  </section>
+
+  <section id="learn">
+    <h2>Learn more</h2>
+    <p class="lede">Want to explore the hobby? These are good places to start.</p>
+    <ul class="links">
+      <li><a href="https://www.psacard.com/">PSA</a>: a leading card grading company, with guides on how condition is judged.</li>
+      <li><a href="https://www.beckett.com/">Beckett</a>: price guides and news for collectors.</li>
+      <li><a href="https://www.baseball-reference.com/">Baseball-Reference</a>: stats for every player in my collection.</li>
+      <li><a href="https://baseballhall.org/">National Baseball Hall of Fame</a>: history of the game and its players.</li>
+      <li><a href="https://www.topps.com/">Topps</a>: the company behind many of the cards I collect.</li>
+    </ul>
+  </section>
+
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
